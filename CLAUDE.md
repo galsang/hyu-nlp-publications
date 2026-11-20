@@ -266,6 +266,7 @@ Current tag categories (used in `data-tags` and as CSS classes):
 | multilingual | tag-multilingual | Multilingual |
 | abstention | tag-abstention | Abstention |
 | confidence | tag-confidence | Confidence Estimation |
+| interpretability | tag-interpretability | Interpretability |
 
 To add a new tag: add CSS class in `style.css`, add filter button in both index pages, use in `data-tags`.
 
