@@ -22,10 +22,15 @@ KO page URL = EN URL with `ko/` inserted after the base, e.g. `.../ko/papers/{sl
 | Paper | Venue | EN Link |
 |-------|-------|---------|
 | Rethinking the Role of Tool Graph Memory in Multi-Turn Tool Use | arXiv 2026 | https://galsang.github.io/hyu-nlp-publications/papers/tool-graph-memory.html |
-| How Learning Governs Unlearning across the Memorization-Generalization Spectrum | arXiv 2026 | https://galsang.github.io/hyu-nlp-publications/papers/learning-governs-unlearning.html |
 | Latent Preference Modeling for Cross-Session Personalized Tool Calling | arXiv 2026 | https://galsang.github.io/hyu-nlp-publications/papers/latent-preference-tool-calling.html |
 | UniKnow: A Unified Framework for Reliable Language Model Behavior across Parametric and External Knowledge | arXiv 2025 | https://galsang.github.io/hyu-nlp-publications/papers/uniknow.html |
 | Investigating the Influence of Prompt-Specific Shortcuts in AI Generated Text Detection | arXiv 2024 | https://galsang.github.io/hyu-nlp-publications/papers/failopt.html |
+
+### 2027
+
+| Paper | Venue | EN Link |
+|-------|-------|---------|
+| How Learning Governs Unlearning across the Memorization-Generalization Spectrum | ICLR 2027 | https://galsang.github.io/hyu-nlp-publications/papers/learning-governs-unlearning.html |
 
 ### 2026
 

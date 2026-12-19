@@ -275,7 +275,7 @@ To add a new tag: add CSS class in `style.css`, add filter button in both index 
 ## Index Page Sections (in order)
 
 1. Preprints
-2. 2026, 2025, 2024, 2023, 2022, 2021 and Earlier (international conferences)
+2. 2027, 2026, 2025, 2024, 2023, 2022, 2021 and Earlier (international conferences)
 3. Journals (학술지)
 4. Domestic Conferences (국내 학술대회)
 5. International Workshops (국제 워크숍)
